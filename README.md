@@ -12,17 +12,19 @@
 
 ## 正确的安装方式
 
-- **推荐：从 npm 安装（支持 DSH 0.3.x 与 0.4.x，可在 DSH 插件详情页一键更新）**
+- **推荐（适合 DSH 0.3.x 与 0.4.x）：先在本仓最新 Release 使用固定 tarball，npm 同步更新后可直接在 DSH 插件详情页一键更新**
 
-  在 DSH **插件（Plugins）→ 添加插件** 输入 `dsh-archived-manager@1.0.0`（或 `dsh-archived-manager`），或执行：
+  当前最新版是 **1.0.3**：本仓 v1.0.3 Release 附件 `dsh-archived-manager-1.0.3.tgz` 已可用。npm 上的 `dsh-archived-manager@1.0.3` 由维护者另行发布；若 npm 尚未显示 1.0.3，请直接使用本仓 Release 的固定 tarball，或执行：
 
   ```bash
-  dsh plugin --profile accept add dsh-archived-manager@1.0.0
+  dsh plugin --profile accept add https://github.com/chen1pengvincent/dsh-archived-manager-dsh03/releases/download/v1.0.3/dsh-archived-manager-1.0.3.tgz
   ```
 
-- **手动安装 tarball（备选）**：在本仓右侧 **Releases** 页面找到对应版本的 Release，复制其中 **`dsh-archived-manager-<版本>.tgz` 附件** 的下载链接使用（不要使用 Source code 或 tag 源码包）。
+  npm 1.0.3 发布后，在 DSH **插件（Plugins）→ 添加插件** 输入 `dsh-archived-manager@1.0.3`，或执行 `dsh plugin --profile accept add dsh-archived-manager@1.0.3`。之后新版本可在 DSH 插件详情页直接点「更新」。
+
+- **手动安装 tarball**：在本仓右侧 **Releases** 页面找到对应版本的 Release，复制其中 **`dsh-archived-manager-<版本>.tgz` 附件** 的下载链接使用（不要使用 Source code 或 tag 源码包）。**当前最新 Release 固定为 v1.0.3**，供插件内置「检查更新」读取。
 - **DSH < 0.3.0-rc.1 旧内核**：请前往主仓的 [v0.4.5 保留版](https://github.com/chen1pengvincent/dsh-archived-manager/releases/tag/v0.4.5)。
 
 ## English summary
 
-This repository hosts **release `.tgz` assets only** for `dsh-archived-manager`'s built-in updater and rollback flow. Tags here point to placeholder commits containing only this README — **do not install via git / `github:` specs from this repository**. Source code, documentation, and issues live at https://github.com/chen1pengvincent/dsh-archived-manager . Recommended install: npm package `dsh-archived-manager` (`dsh plugin --profile <name> add dsh-archived-manager@1.0.0`), which also enables one-click updates on DSH's Plugins page.
+This repository hosts **release `.tgz` assets only** for `dsh-archived-manager`'s built-in updater and rollback flow. Tags here point to placeholder commits containing only this README — **do not install via git / `github:` specs from this repository**. Source code, documentation, and issues live at https://github.com/chen1pengvincent/dsh-archived-manager . The latest release here is **v1.0.3** (for DSH 0.3.0-rc.1 through 0.4.x); its pinned tarball is `dsh-archived-manager-1.0.3.tgz`. Install it from this repository's Release asset while the npm package is catching up; once `dsh-archived-manager@1.0.3` is on npm, installing from npm also enables one-click updates on DSH's Plugins page. Users on DSH < 0.3.0-rc.1 should stay on the main repository's v0.4.5 release.
