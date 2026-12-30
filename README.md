@@ -17,10 +17,12 @@
   当前最新版是 **1.0.3**：本仓 v1.0.3 Release 附件 `dsh-archived-manager-1.0.3.tgz` 已可用。npm 上的 `dsh-archived-manager@1.0.3` 由维护者另行发布；若 npm 尚未显示 1.0.3，请直接使用本仓 Release 的固定 tarball，或执行：
 
   ```bash
-  dsh plugin --profile accept add https://github.com/chen1pengvincent/dsh-archived-manager-dsh03/releases/download/v1.0.3/dsh-archived-manager-1.0.3.tgz
+  dsh plugin --profile <profile> add https://github.com/chen1pengvincent/dsh-archived-manager-dsh03/releases/download/v1.0.3/dsh-archived-manager-1.0.3.tgz
   ```
 
-  npm 1.0.3 发布后，在 DSH **插件（Plugins）→ 添加插件** 输入 `dsh-archived-manager@1.0.3`，或执行 `dsh plugin --profile accept add dsh-archived-manager@1.0.3`。之后新版本可在 DSH 插件详情页直接点「更新」。
+  命令中的 `<profile>` 请替换为实际的 profile 名（例如 `desktop`）。
+
+  npm 1.0.3 发布后，在 DSH **插件（Plugins）→ 添加插件** 输入 `dsh-archived-manager@1.0.3`，或执行 `dsh plugin --profile <profile> add dsh-archived-manager@1.0.3`。之后新版本可在 DSH 插件详情页直接点「更新」。
 
 - **手动安装 tarball**：在本仓右侧 **Releases** 页面找到对应版本的 Release，复制其中 **`dsh-archived-manager-<版本>.tgz` 附件** 的下载链接使用（不要使用 Source code 或 tag 源码包）。**当前最新 Release 固定为 v1.0.3**，供插件内置「检查更新」读取。
 - **DSH < 0.3.0-rc.1 旧内核**：请前往主仓的 [v0.4.5 保留版](https://github.com/chen1pengvincent/dsh-archived-manager/releases/tag/v0.4.5)。
